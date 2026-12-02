@@ -9,6 +9,7 @@
 
     <ItemGroup>
       <Content Include="bin\Debug\net11.0\input.txt" />
+      <Content Include="bin\Debug\net11.0\part_two.txt" />
       <Content Include="bin\Debug\net11.0\test_input.txt" />
     </ItemGroup>
 
